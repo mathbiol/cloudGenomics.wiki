@@ -5,11 +5,11 @@ This is an attempt to develop a domain user-facing genomics analysis pipeline. T
 The client side components are the focus of this effort, and they are entirely developed in the [Web Platform](http://webplatform.org) environment. To make that possible, however, we'll need to rely on a Web-friendly HTTP REST API exposed by a computational genomics resource. We'll start by relying on [DNA Nexus](https://www.dnanexus.com/), and we'll see how how that goes. The starting point is very hopeful as the RESTfull interoperability is already supported by a JavaScript library, https://github.com/dnanexus/dx-javascript-toolkit.  
 
 ### People
+[![Stony Brook University](http://www.stonybrookmedicine.edu/sites/all/themes/SBMtemplate/images/SBMed-logo.png)](http://www.stonybrookmedicine.edu/)  <a href="#"><img src="https://imm.medicina.ulisboa.pt/themes/gbnt/images/logo_imm.png" height="60"></a>
 
 **Jonas Almeida, PhD** ...
 
 **David Francisco, MS** ..
-
 
 ### Log
 
