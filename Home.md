@@ -13,8 +13,8 @@ The client side components are the focus of this effort, and they are entirely d
 
 ### Log
 
-* Oct 2nd - infrastructure configured, including a) this github repository, b) a Nitrous.io nodejs + mongodb container, and a DNA Nexus account.
-
+* **Oct 2, 2015** - infrastructure configured, including a) this github repository, b) a Nitrous.io nodejs + mongodb container, and a DNA Nexus account.
+* **Oct 4** - we start ...
 ...
 
 ### Reference
