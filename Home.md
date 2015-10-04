@@ -1,21 +1,22 @@
-Welcome to the cloudGenomics wiki!
 ### About
 This is an attempt to develop a domain user-facing genomics analysis pipeline. The workplan has the very specific goal of assisting with the analysis of whole genome data of <i>Streptococcus pneumoniae</i> strains being studied at the [Tomasz Lab](http://www.rockefeller.edu/research/faculty/labheads/AlexanderTomasz/) at the Rockefeller University. Along the way, we expect to establish a suite of Web Applications and JavaScript libraries that deliver on broader goal of domain-facing cloud genomics.
 
+### Approach
+The client side components are the focus of this effort, and they are entirely developed in the [Web Platform](http://webplatform.org) environment. To make that possible, however, we'll need to rely on a Web-friendly HTTP REST API exposed by a computational genomics resource. We'll start by relying on [DNA Nexus](https://www.dnanexus.com/), and we'll see how how that goes. The starting point is very hopeful as the RESTfull interoperability is already supported by a JavaScript library, https://github.com/dnanexus/dx-javascript-toolkit.  
+
 ### People
 
-#### Jonas Almeida
+**Jonas Almeida, PhD** ...
 
-#### David Francisco
+**David Francisco, MS** ..
 
 
-## Log
+### Log
 
-### Infrastructure
-* Set GitHub rep
-* Nitrous.io node container with mongodb installed
-* DNA Nexus account
+* Oct 2nd - infrastructure configured, including a) this github repository, b) a Nitrous.io nodejs + mongodb container, and a DNA Nexus account.
+
 ...
 
+### Reference
 
-## Reference
+
