@@ -19,4 +19,10 @@ The client side components are the focus of this effort, and they are entirely d
 
 ### Reference
 
+* Staging
+
+Jonas - http://bit.ly/jonasalmeida
+
+David - 
+
 
