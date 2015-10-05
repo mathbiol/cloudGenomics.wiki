@@ -23,6 +23,5 @@ The client side components are the focus of this effort, and they are entirely d
 
 Jonas - http://bit.ly/jonasalmeida
 
-David - 
-
+David - http://bit.ly/davidmffrancisco
 
